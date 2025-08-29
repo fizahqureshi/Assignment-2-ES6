@@ -1,0 +1,119 @@
+ body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f7fa;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: #333;
+    }
+
+    .wrapper {
+      display: flex;
+      gap: 30px;
+      background: #fff;
+      padding: 40px;
+      border-radius: 18px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+      width: 750px;
+      max-width: 95%;
+      transition: transform 0.3s ease;
+    }
+
+    .wrapper:hover {
+      transform: translateY(-6px);
+    }
+
+    .card {
+      flex: 1;
+      padding: 20px;
+      border-radius: 15px;
+      background: #fafafa;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .card img {
+      max-width: 120px;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      margin: 0;
+      font-weight: 500;
+      font-size: 18px;
+      color: #222;
+    }
+
+    .container {
+      flex: 1;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+      font-weight: 600;
+      color: #222;
+    }
+
+    select, button {
+      width: 100%;
+      padding: 12px;
+      margin: 12px 0;
+      font-size: 16px;
+      border-radius: 12px;
+      outline: none;
+      transition: all 0.3s ease;
+    }
+
+    select {
+      border: 2px solid #e0e0e0;
+      background: #fafafa;
+      color: #333;
+    }
+
+    select:focus {
+      border-color: #6a11cb;
+      box-shadow: 0 0 6px rgba(106, 17, 203, 0.4);
+    }
+
+    button {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      border: none;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(37,117,252,0.3);
+    }
+
+    button:hover {
+      opacity: 0.95;
+      transform: scale(1.03);
+    }
+
+    #result {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      animation: fadeIn 0.6s ease;
+      color: #444;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive for small screens */
+    @media(max-width: 768px) {
+      .wrapper {
+        flex-direction: column;
+        text-align: center;
+      }
+    }

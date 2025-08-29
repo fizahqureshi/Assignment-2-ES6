@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    
+  <div class="wrapper">
+    <div class="card" id="mobileCard" style="display:none;">
+      <img id="mobileImg" src="" alt="Mobile">
+      <p id="mobileName"></p>
+    </div>
+    <div class="container">
+      <h2>Mobile filter app</h2>
+
+      <select id="brandSelect" onchange="populateModels()">
+        <option value="">Select Mobile Brand</option>
+        <option value="samsung">Samsung</option>
+        <option value="apple">Apple</option>
+        <option value="realme">realme</option>
+        <option value="vivo">vivo</option>
+        <option value="google">google</option>
+        <option value="redme">redme</option>
+        <option value="motorola">motorola</option>
+      </select>
+
+      <select id="modelSelect" disabled>
+        <option value="">Select Model</option>
+      </select>
+      <button onclick="showSelection()">Search</button>
+
+<div id="result"></div>
+    </div>
+  </div>
+
+ </body>
+ <script src="app.js"></script>
+ </html>
